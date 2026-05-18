@@ -4,5 +4,10 @@
 	<Property Name="NI.Lib.SourceVersion" Type="Int">536903680</Property>
 	<Property Name="NI.Lib.Version" Type="Str">1.0.0.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
+	<Item Name="_support" Type="Folder">
+		<Item Name="Graph-UpdatePlotLegend.vi" Type="VI" URL="../_support/Graph-UpdatePlotLegend.vi"/>
+		<Item Name="Waveform-GetAttributes.vi" Type="VI" URL="../_support/Waveform-GetAttributes.vi"/>
+	</Item>
 	<Item Name="WaveformDisplay.vi" Type="VI" URL="../WaveformDisplay.vi"/>
+	<Item Name="WaveformDisplay2.vi" Type="VI" URL="../WaveformDisplay2.vi"/>
 </Library>
