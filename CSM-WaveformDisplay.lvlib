@@ -8,6 +8,8 @@
 		<Item Name="Graph-UpdatePlotLegend.vi" Type="VI" URL="../_support/Graph-UpdatePlotLegend.vi"/>
 		<Item Name="Waveform-GetAttributes.vi" Type="VI" URL="../_support/Waveform-GetAttributes.vi"/>
 	</Item>
+	<Item Name="WaveformDisplay(Multi-Refs).vi" Type="VI" URL="../WaveformDisplay(Multi-Refs).vi"/>
+	<Item Name="WaveformDisplay(SingleRef).vi" Type="VI" URL="../WaveformDisplay(SingleRef).vi"/>
 	<Item Name="WaveformDisplay.vi" Type="VI" URL="../WaveformDisplay.vi"/>
 	<Item Name="WaveformDisplay2.vi" Type="VI" URL="../WaveformDisplay2.vi"/>
 </Library>
